@@ -1,0 +1,36 @@
+{
+  "pricing_checked": "2026-11-30",
+  "months": 12,
+  "monthly_labels": [1000, 10000, 50000, 100000, 250000, 500000, 1000000],
+  "base_case_monthly_labels": 50000,
+  "labor_usd_per_hour": 75,
+  "api": {
+    "model": "gpt-6.2-sol",
+    "input_usd_per_million_tokens": 2,
+    "output_usd_per_million_tokens": 10,
+    "input_tokens_per_label": 240,
+    "billed_output_tokens_per_label": 60,
+    "setup_hours": 6,
+    "monthly_maintenance_hours": 1,
+    "source": "https://developers.openai.com/api/docs/models/gpt-6.2-sol"
+  },
+  "self_hosted": {
+    "model": "gpt-oss-20b with QLoRA adapter",
+    "setup_hours": 30,
+    "monthly_maintenance_hours": 3,
+    "training_gpu_hours": 16,
+    "training_usd_per_gpu_hour": 0.59,
+    "dedicated_usd_per_gpu_hour": 0.27,
+    "dedicated_gpu_hours_per_month": 730,
+    "serverless_usd_per_gpu_hour": 0.75,
+    "serverless_overhead_gpu_hours_per_month": 2,
+    "labels_per_active_gpu_second": 2,
+    "persistent_storage_gb": 50,
+    "storage_usd_per_gb_month": 0.07,
+    "source": "https://www.runpod.io/articles/guides/ai-server-cost"
+  },
+  "sensitivity": {
+    "correction_usd_per_error": 0.25,
+    "api_accuracy_advantage_percentage_points": [0, 5, -3]
+  }
+}

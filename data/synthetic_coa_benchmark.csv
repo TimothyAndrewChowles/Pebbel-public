@@ -1,0 +1,145 @@
+example_id,property_id,split,account_label,account_context,gold_label
+SYN-001,SYN-P01,train,Apartment rent receipts,Tenant payments for residential leases,RENTAL_INCOME
+SYN-002,SYN-P01,train,Water service invoices,Monthly municipal water consumption,UTILITIES
+SYN-003,SYN-P01,train,Plumber repair labor,Outside plumber fixed a leaking supply line,REPAIRS_MAINTENANCE
+SYN-004,SYN-P01,train,Leasing staff wages,Hourly pay for employees on the property payroll,PAYROLL
+SYN-005,SYN-P01,train,County parcel tax bill,Recurring tax assessed on the real estate parcel,PROPERTY_TAX
+SYN-006,SYN-P01,train,Building hazard premium,Premium for property hazard insurance coverage,INSURANCE
+SYN-007,SYN-P01,train,Townhome monthly rent,Scheduled base rent for leased units,RENTAL_INCOME
+SYN-008,SYN-P01,train,Electricity common areas,Power for hallways and shared amenity spaces,UTILITIES
+SYN-009,SYN-P01,train,HVAC troubleshooting visit,Contractor repaired an existing air handler,REPAIRS_MAINTENANCE
+SYN-010,SYN-P01,train,Onsite manager salary,Base salary paid to the property manager,PAYROLL
+SYN-011,SYN-P01,train,Municipal real estate levy,City tax based on assessed building value,PROPERTY_TAX
+SYN-012,SYN-P01,train,General liability policy bill,Premium for property general liability protection,INSURANCE
+SYN-013,SYN-P02,train,Residential lease income,Recurring dwelling rent posted to the property ledger,RENTAL_INCOME
+SYN-014,SYN-P02,train,Gas bill central boilers,Natural gas purchased for central heat,UTILITIES
+SYN-015,SYN-P02,train,Door closer replacement,Minor repair to a broken entry door closer,REPAIRS_MAINTENANCE
+SYN-016,SYN-P02,train,Maintenance crew regular pay,Wages for in-house maintenance employees,PAYROLL
+SYN-017,SYN-P02,train,School district property tax,School district portion of the annual parcel tax,PROPERTY_TAX
+SYN-018,SYN-P02,train,CGL monthly premium,Installment for commercial general liability coverage,INSURANCE
+SYN-019,SYN-P02,train,Rent collected current month,Payments against this month's apartment rent,RENTAL_INCOME
+SYN-020,SYN-P02,train,Sewer usage bill,Municipal wastewater service for the property,UTILITIES
+SYN-021,SYN-P02,train,Unit wall patch charges,Contractor repaired damaged drywall,REPAIRS_MAINTENANCE
+SYN-022,SYN-P02,train,Overtime site staff,Extra wages paid to onsite employees,PAYROLL
+SYN-023,SYN-P02,train,Valorem tax expense,Tax assessed against the site's real estate,PROPERTY_TAX
+SYN-024,SYN-P02,train,Apartment property coverage,Premium for policy protecting the physical asset,INSURANCE
+SYN-025,SYN-P03,train,Studio unit rent,Base charge due under studio leases,RENTAL_INCOME
+SYN-026,SYN-P03,train,Outdoor lighting power,Electric consumption for site lights,UTILITIES
+SYN-027,SYN-P03,train,Elevator service repair,Technician cleared a door fault on existing elevator,REPAIRS_MAINTENANCE
+SYN-028,SYN-P03,train,Assistant manager compensation,Salary paid to an employee on property payroll,PAYROLL
+SYN-029,SYN-P03,train,Property tax accrual,Monthly accrual toward the annual county tax bill,PROPERTY_TAX
+SYN-030,SYN-P03,train,Umbrella policy expense,Premium for excess liability coverage,INSURANCE
+SYN-031,SYN-P03,train,Occupied unit rent revenue,Tenant rent earned from occupied apartments,RENTAL_INCOME
+SYN-032,SYN-P03,train,Domestic hot water gas,Gas delivered to the water heating plant,UTILITIES
+SYN-033,SYN-P03,train,Garage gate maintenance,Routine service for existing gate controller,REPAIRS_MAINTENANCE
+SYN-034,SYN-P03,train,Porter hourly earnings,Payroll for a directly employed porter,PAYROLL
+SYN-035,SYN-P03,train,Real estate taxes payable,County assessment against the land and building,PROPERTY_TAX
+SYN-036,SYN-P03,train,Fire insurance premium,Insurance premium for fire protection,INSURANCE
+SYN-037,SYN-P04,train,Base rent from residents,Monthly dwelling charges before fees,RENTAL_INCOME
+SYN-038,SYN-P04,train,Property electric utility,Power billed by the electric company,UTILITIES
+SYN-039,SYN-P04,train,Sink trap materials,Replacement parts used to stop a unit leak,REPAIRS_MAINTENANCE
+SYN-040,SYN-P04,train,Weekend leasing payroll,Hours paid to the leasing office staff,PAYROLL
+SYN-041,SYN-P04,train,Tax collector parcel invoice,Tax collector invoice for the property's assessment,PROPERTY_TAX
+SYN-042,SYN-P04,train,Property casualty policy,Annual premium for property and casualty coverage,INSURANCE
+SYN-043,SYN-P04,train,Rent roll billing,Apartment rent billed from the monthly rent roll,RENTAL_INCOME
+SYN-044,SYN-P04,train,Water and wastewater,Metered consumption and sewer service,UTILITIES
+SYN-045,SYN-P04,train,Replace failed receptacle,Electrician repaired an existing outlet,REPAIRS_MAINTENANCE
+SYN-046,SYN-P04,train,Groundskeeper wages,Employee wages for property grounds staff,PAYROLL
+SYN-047,SYN-P04,train,Building ownership levy,Local real property tax on assessed value,PROPERTY_TAX
+SYN-048,SYN-P04,train,Wind coverage installment,Installment on a building wind policy,INSURANCE
+SYN-049,SYN-P05,train,Residential gross rent,Contract rent billed across occupied units,RENTAL_INCOME
+SYN-050,SYN-P05,train,Laundry room electricity,House meter power for common laundry,UTILITIES
+SYN-051,SYN-P05,train,Appliance minor repairs,Contractor repaired existing refrigerators,REPAIRS_MAINTENANCE
+SYN-052,SYN-P05,train,Site supervisor earnings,Regular paycheck for the onsite supervisor,PAYROLL
+SYN-053,SYN-P05,train,County realty tax installment,First installment for the county parcel tax,PROPERTY_TAX
+SYN-054,SYN-P05,train,Flood policy premium,Insurer bill for flood coverage,INSURANCE
+SYN-055,SYN-P05,train,Lease payments residential,Monthly rent paid by residents,RENTAL_INCOME
+SYN-056,SYN-P05,train,Gas supply charge,Commodity gas and delivery charge,UTILITIES
+SYN-057,SYN-P05,train,Fire panel maintenance,Vendor serviced existing alarm components,REPAIRS_MAINTENANCE
+SYN-058,SYN-P05,train,Resident services staff pay,Wages paid to resident services employees,PAYROLL
+SYN-059,SYN-P05,train,District property levy,Special district portion of real estate tax,PROPERTY_TAX
+SYN-060,SYN-P05,train,Liability coverage annual,Annual general liability insurance premium,INSURANCE
+SYN-061,SYN-P06,train,One-bedroom rental revenue,Scheduled rent from one-bedroom leases,RENTAL_INCOME
+SYN-062,SYN-P06,train,Irrigation water meter,Water consumption for the landscape meter,UTILITIES
+SYN-063,SYN-P06,train,Boiler clean and tune,Routine vendor service for existing boiler,REPAIRS_MAINTENANCE
+SYN-064,SYN-P06,train,Staff bonus property team,Cash bonus processed through employee payroll,PAYROLL
+SYN-065,SYN-P06,train,Tax on land value,Parcel tax assessed on land value,PROPERTY_TAX
+SYN-066,SYN-P06,train,Master insurance policy,Share of blanket property insurance premium,INSURANCE
+SYN-067,SYN-P06,train,Dwelling unit charges,Monthly tenant charges for apartment occupancy,RENTAL_INCOME
+SYN-068,SYN-P06,train,Unoccupied unit electricity,Electric bills paid during apartment vacancy,UTILITIES
+SYN-069,SYN-P06,train,Broken stair handrail fix,Labor and fasteners to secure existing rail,REPAIRS_MAINTENANCE
+SYN-070,SYN-P06,train,Office payroll adjustment,Correction to onsite employee wages,PAYROLL
+SYN-071,SYN-P06,train,General property assessment,Annual tax charge based on assessed property value,PROPERTY_TAX
+SYN-072,SYN-P06,train,Premium for boiler coverage,Insurance premium covering equipment breakdown,INSURANCE
+SYN-073,SYN-P07,validation,Current lease rent receipts,Cash received for current apartment leases,RENTAL_INCOME
+SYN-074,SYN-P07,validation,H2O sewer billing,Municipal utility bill for water and wastewater,UTILITIES
+SYN-075,SYN-P07,validation,Electrical service call,Vendor replaced a failed breaker,REPAIRS_MAINTENANCE
+SYN-076,SYN-P07,validation,Maintenance payroll OT,Overtime paid to employees on maintenance team,PAYROLL
+SYN-077,SYN-P07,validation,Local ad valorem charge,Municipal tax against assessed parcel value,PROPERTY_TAX
+SYN-078,SYN-P07,validation,Casualty policy renewal,Renewal premium for building casualty insurance,INSURANCE
+SYN-079,SYN-P07,validation,Apt lease rent,Rent under signed residential leases,RENTAL_INCOME
+SYN-080,SYN-P07,validation,Elevator power,Metered electric service for the elevator circuits,UTILITIES
+SYN-081,SYN-P07,validation,Pump seal repair,Outside mechanical contractor repaired a leaking pump,REPAIRS_MAINTENANCE
+SYN-082,SYN-P07,validation,Leasing commission wages,Employee commissions processed in payroll,PAYROLL
+SYN-083,SYN-P07,validation,Assessors office levy,Tax assessed to the owner of the parcel,PROPERTY_TAX
+SYN-084,SYN-P07,validation,Insurance endorsement add-on,Additional premium to expand building coverage,INSURANCE
+SYN-085,SYN-P08,validation,Monthly dwelling lease,Base rental charge for apartments,RENTAL_INCOME
+SYN-086,SYN-P08,validation,Utility reconnect bill,Power provider charge for restoring electric service,UTILITIES
+SYN-087,SYN-P08,validation,Roof leak patch work,Localized patch to repair existing roof,REPAIRS_MAINTENANCE
+SYN-088,SYN-P08,validation,Property accountant salary,Payroll allocation for a directly employed accountant,PAYROLL
+SYN-089,SYN-P08,validation,Realty tax true-up,Adjustment to accrual after receipt of final county bill,PROPERTY_TAX
+SYN-090,SYN-P08,validation,Excess liability installment,Payment on an excess liability insurance policy,INSURANCE
+SYN-091,SYN-P08,validation,Contract base rent earned,Rent recognized for occupied apartments,RENTAL_INCOME
+SYN-092,SYN-P08,validation,Boiler fuel utility,Metered gas consumption for central heat,UTILITIES
+SYN-093,SYN-P08,validation,Pool pump repair parts,Replacement seal and fittings for existing pump,REPAIRS_MAINTENANCE
+SYN-094,SYN-P08,validation,Caretaker employee expense,Wages paid to the property caretaker,PAYROLL
+SYN-095,SYN-P08,validation,School levy installment,School district levy listed on real estate tax bill,PROPERTY_TAX
+SYN-096,SYN-P08,validation,Earthquake coverage charge,Insurer bill for earthquake protection,INSURANCE
+SYN-097,SYN-P09,test,4001 RCPT BSE,Resident payments for the current month's lease rent,RENTAL_INCOME
+SYN-098,SYN-P09,test,City water assessment,Recurring charge based on metered water use,UTILITIES
+SYN-099,SYN-P09,test,Water service repair,Plumber fixed a broken building water line,REPAIRS_MAINTENANCE
+SYN-100,SYN-P09,test,Repairs labor in-house,Timesheet wages for employed maintenance staff,PAYROLL
+SYN-101,SYN-P09,test,City assessment regular,Annual assessed-value tax levied by the city,PROPERTY_TAX
+SYN-102,SYN-P09,test,County escrow insurance disbursement,Lender paid the building policy premium from escrow,INSURANCE
+SYN-103,SYN-P09,test,Employee apartment rent,Staff member pays rent under a residential lease,RENTAL_INCOME
+SYN-104,SYN-P09,test,HVAC electric,Power consumed by central heating and cooling equipment,UTILITIES
+SYN-105,SYN-P09,test,HVAC technician labor,Outside contractor resolved a no-cooling call,REPAIRS_MAINTENANCE
+SYN-106,SYN-P09,test,Storm callout premium,Extra wages for an employee called into work,PAYROLL
+SYN-107,SYN-P09,test,Millage on improvements,County tax on assessed value of improvements,PROPERTY_TAX
+SYN-108,SYN-P09,test,Boiler service coverage premium,Insurer charged for equipment breakdown coverage,INSURANCE
+SYN-109,SYN-P10,test,Rent income furnished units,Monthly dwelling rent for furnished apartments,RENTAL_INCOME
+SYN-110,SYN-P10,test,Water line service,Municipal water delivery billed by usage,UTILITIES
+SYN-111,SYN-P10,test,Refrigerator compressor service,Vendor repair to make an existing appliance usable,REPAIRS_MAINTENANCE
+SYN-112,SYN-P10,test,Property liaison base pay,Monthly salary for an onsite employee,PAYROLL
+SYN-113,SYN-P10,test,Property tax protest credit,Refund of parcel tax after successful reassessment,PROPERTY_TAX
+SYN-114,SYN-P10,test,Property insurance audit true-up,Premium change after insurer audit,INSURANCE
+SYN-115,SYN-P10,test,Retro rent adjustment,Prior-month base rent billed following a lease amendment,RENTAL_INCOME
+SYN-116,SYN-P10,test,Common meter true-up,Power company reconciled the prior month usage estimate,UTILITIES
+SYN-117,SYN-P10,test,Elevator emergency callback,Service technician repaired a failed sensor,REPAIRS_MAINTENANCE
+SYN-118,SYN-P10,test,Tech standby compensation,On-call pay from payroll to employed technicians,PAYROLL
+SYN-119,SYN-P10,test,County escrow tax disbursement,Lender paid the real estate tax bill from escrow,PROPERTY_TAX
+SYN-120,SYN-P10,test,Fire protection coverage,Insurance premium for fire damage protection,INSURANCE
+SYN-121,SYN-P11,test,Weekly resident rent,Rent for apartment occupancy billed weekly,RENTAL_INCOME
+SYN-122,SYN-P11,test,Gas transportation,Pipeline delivery line item on natural gas bill,UTILITIES
+SYN-123,SYN-P11,test,Maintenance contract overtime,Third-party vendor billed weekend boiler repair,REPAIRS_MAINTENANCE
+SYN-124,SYN-P11,test,Leasing renewal incentive,Cash incentive processed as employee compensation,PAYROLL
+SYN-125,SYN-P11,test,Fire district parcel levy,Annual property tax line for the fire district,PROPERTY_TAX
+SYN-126,SYN-P11,test,Rental loss endorsement premium,Insurance charge for rental income loss coverage,INSURANCE
+SYN-127,SYN-P11,test,Dwelling fee per lease,Recurring base rent under the occupancy agreement,RENTAL_INCOME
+SYN-128,SYN-P11,test,County wastewater service,Recurring sewer service charge from county utility,UTILITIES
+SYN-129,SYN-P11,test,Boiler gas valve replacement,Technician installed a replacement part on existing boiler,REPAIRS_MAINTENANCE
+SYN-130,SYN-P11,test,Payroll shift differential,Extra hourly wages for late-shift site staff,PAYROLL
+SYN-131,SYN-P11,test,Tax proration real property,Parcel tax expense prorated at transfer,PROPERTY_TAX
+SYN-132,SYN-P11,test,Building policy installment,Monthly installment charged by property insurer,INSURANCE
+SYN-133,SYN-P12,test,Unit revenue lease extension,Rent charged during a residential lease extension,RENTAL_INCOME
+SYN-134,SYN-P12,test,Make-ready power,Provider bill for electricity serving empty units,UTILITIES
+SYN-135,SYN-P12,test,Leak mitigation supplies,Parts used to repair an apartment faucet,REPAIRS_MAINTENANCE
+SYN-136,SYN-P12,test,Supervisor training hours,Paid employee time spent in training,PAYROLL
+SYN-137,SYN-P12,test,Municipal valuation catch-up,Supplemental ad valorem tax for prior assessment year,PROPERTY_TAX
+SYN-138,SYN-P12,test,Liability deductible buy-down,Premium to reduce the policy deductible,INSURANCE
+SYN-139,SYN-P12,test,Net residential rent posted,Base rent recognized from signed leases after credits,RENTAL_INCOME
+SYN-140,SYN-P12,test,Site streetlight tariff,Monthly electric utility tariff for outdoor lights,UTILITIES
+SYN-141,SYN-P12,test,Storm door hardware invoice,Contractor repaired a damaged latch and hinge,REPAIRS_MAINTENANCE
+SYN-142,SYN-P12,test,Unit turnover crew time,Timecard wages for directly employed maintenance staff,PAYROLL
+SYN-143,SYN-P12,test,Land and structures assessment,County tax based on appraised parcel and building value,PROPERTY_TAX
+SYN-144,SYN-P12,test,Terrorism coverage allocation,Building share of a commercial policy premium,INSURANCE
